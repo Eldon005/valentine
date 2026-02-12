@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💕 Will You Be My Valentine? 💕</title>
+    <meta name="description" content="A special Valentine's Day surprise just for you">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- ✨ Splash / Tap to Enter Screen ✨ -->
+    <div class="splash-screen" id="splashScreen">
+        <div class="splash-content">
+            <div class="splash-heart">💌</div>
+            <h2 class="splash-title">You Have a Special Message</h2>
+            <p class="splash-sub">Tap anywhere to open 💕</p>
+            <div class="splash-ripple"></div>
+        </div>
+    </div>
+
+    <!-- Hidden YouTube Audio (iframe embed) -->
+    <iframe id="ytAudio"
+        src="https://www.youtube.com/embed/Ip6cw8gfHHI?autoplay=0&loop=1&playlist=Ip6cw8gfHHI&controls=0&showinfo=0&modestbranding=1&enablejsapi=1"
+        allow="autoplay; encrypted-media"
+        style="position:fixed;top:-9999px;left:-9999px;width:1px;height:1px;border:none;pointer-events:none;"></iframe>
+
+    <!-- Falling Hearts Container -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Sparkle overlay -->
+    <div class="sparkles" id="sparkles"></div>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent" style="display:none;">
+        <div class="card" id="questionCard">
+            <!-- Decorative elements -->
+            <div class="card-glow"></div>
+            <div class="corner-heart top-left">💕</div>
+            <div class="corner-heart top-right">💕</div>
+            <div class="corner-heart bottom-left">💕</div>
+            <div class="corner-heart bottom-right">💕</div>
+
+            <!-- Big animated heart -->
+            <div class="big-heart" id="bigHeart">
+                <span class="heart-icon">❤️</span>
+            </div>
+
+            <!-- Question -->
+            <h1 class="question-title">
+                <span class="line1">Will You Be</span>
+                <span class="line2">My Valentine?</span>
+            </h1>
+
+            <p class="subtitle">Every moment with you feels like a dream I never want to wake up from ✨</p>
+
+            <!-- Buttons -->
+            <div class="buttons-container">
+                <button class="btn btn-yes" id="yesBtn" onclick="sayYes()">
+                    <span class="btn-text">Yes! 💖</span>
+                    <span class="btn-sparkle"></span>
+                </button>
+                <button class="btn btn-no" id="noBtn">
+                    <span class="btn-text">No 😢</span>
+                </button>
+            </div>
+
+            <p class="hint-text" id="hintText"></p>
+        </div>
+    </main>
+
+    <!-- Music Toggle -->
+    <div class="music-toggle" id="musicToggle" title="Toggle Music" style="display:none;">🔊</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💖 You Said Yes! 💖</title>
+    <meta name="description" content="A love message just for you">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="yes-page">
+    <!-- Hidden YouTube Audio -->
+    <iframe id="ytAudio"
+        src="https://www.youtube.com/embed/Ip6cw8gfHHI?autoplay=1&loop=1&playlist=Ip6cw8gfHHI&controls=0&showinfo=0&modestbranding=1"
+        allow="autoplay; encrypted-media"
+        style="position:fixed;top:-9999px;left:-9999px;width:1px;height:1px;border:none;pointer-events:none;"></iframe>
+
+    <!-- Falling Hearts Container -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+    <!-- Fireworks -->
+    <canvas id="fireworksCanvas"></canvas>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="card yes-card" id="yesCard">
+            <div class="card-glow yes-glow"></div>
+
+            <!-- Celebration emojis -->
+            <div class="celebration-emojis">
+                <span class="float-emoji e1">💕</span>
+                <span class="float-emoji e2">🥰</span>
+                <span class="float-emoji e3">💗</span>
+                <span class="float-emoji e4">✨</span>
+                <span class="float-emoji e5">💘</span>
+                <span class="float-emoji e6">🌹</span>
+            </div>
+
+            <!-- Big heart animation -->
+            <div class="mega-heart">
+                <span>💖</span>
+            </div>
+
+            <h1 class="yes-title">
+                <span class="word" style="--i:0">You</span>
+                <span class="word" style="--i:1">Made</span>
+                <span class="word" style="--i:2">Me</span>
+                <span class="word" style="--i:3">The</span>
+                <span class="word" style="--i:4">Happiest!</span>
+            </h1>
+
+            <div class="love-letter">
+                <p class="letter-line" style="--d:0.5s">دانتي حياتي نبضي وقلبي </p>
+                <p class="letter-line" style="--d:0.8s">بحبك اليوم وكل يوم للابد</p>
+                <p class="letter-line" style="--d:1.1s">أن شاء الله حنضل مع بعض دايما</p>
+                <p class="letter-line" style="--d:1.4s">معك عرفت طعم السعادة و معنى الحب </p>
+                <p class="letter-line" style="--d:1.7s">الله يخليلي اياكي ويحفظك يارب</p>
+                <p class="letter-line highlight big" style="--d:2.0s">بحبك</p>
+                <p class="letter-line highlight" style="--d:2.3s">You're not just my Valentine —</p>
+                <p class="letter-line highlight big" style="--d:2.6s">You're my everything. 💕</p>
+            </div>
+
+            <div class="love-meter">
+                <p class="meter-label">My Love For You</p>
+                <div class="meter-bar">
+                    <div class="meter-fill" id="loveMeter"></div>
+                    <span class="meter-text">∞ Infinite</span>
+                </div>
+            </div>
+
+            <div class="final-message">
+                <p>Happy Valentine's Day, my love! 🌹</p>
+                <span class="heart-beat-emoji">❤️</span>
+            </div>
+
+            <button class="btn btn-back" onclick="window.location.href='index.html'">
+                <span class="btn-text">← Back to Start</span>
+            </button>
+        </div>
+    </main>
+
+    <!-- Music Toggle -->
+    <div class="music-toggle" id="musicToggle" title="Toggle Music">🔊</div>
+
+    <script src="yes.js"></script>
+</body>
+
+</html>
